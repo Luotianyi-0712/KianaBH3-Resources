@@ -1,4 +1,4 @@
-# BH3-DATA
+# BH3-8.3DATA
 
 GameVersion: OSPROD 8.3
 
